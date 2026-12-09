@@ -9,10 +9,10 @@
 <a href="https://portfolio-sitrakaniaina.onrender.com/">
   <img src="https://img.shields.io/badge/Portfolio-Voir%20mon%20site-42b883?style=for-the-badge&logo=googlechrome&logoColor=white" />
 </a>
-<a href="https://www.linkedin.com/in/TON-LIEN-LINKEDIN">
+<a href="https://www.linkedin.com/in/sitrakiniaina-raharilovatiana-780052418/">
   <img src="https://img.shields.io/badge/LinkedIn-Me%20contacter-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
-<a href="mailto:TON-EMAIL@exemple.com">
+<a href="mailto:sitraka11raharilovatiana@gmail.com">
   <img src="https://img.shields.io/badge/Email-Écris--moi-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
 
