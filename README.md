@@ -1,76 +1,108 @@
 <div align="center">
 
-# Sitraka Niaina Raharilovatiana
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:42b883,100:3178c6&height=200&section=header&text=RAHARILOVATIANA%20Sitrakiniaina&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Développeur%20%Backend/Mobile%20%7C%JAVA%20%7C%SPING%20%7C%ANDROID/IOS&descAlignY=58&descSize=18" alt="banner" />
 
-### Développeur backend · Java / Spring Boot · Applications web et mobiles
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=42B883&center=true&vCenter=true&width=650&lines=Bienvenue+sur+mon+profil+%F0%9F%91%8B;D%C3%A9veloppeur+Full-Stack+%40+Madagascar+%F0%9F%87%B2%F0%9F%87%AC;MEAN+Stack+%7C+Vue.js+%7C+Spring+Boot;Toujours+en+train+d'apprendre+et+de+construire+%F0%9F%9A%80" alt="Typing SVG" />
 
-Madagascar 🇲🇬
+<br/>
 
-[![GitHub](https://img.shields.io/badge/GitHub-SitrakaNiaina-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SitrakaNiaina)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Me_contacter-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sitrakiniaina-raharilovatiana-780052418/)
-[![Email](https://img.shields.io/badge/Email-Me_contacter-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sitraka11raharilovatiana@gmail.com)
+<a href="https://github.com/SitrakaNiaina">
+  <img src="https://img.shields.io/badge/Portfolio-42b883?style=for-the-badge&logo=googlechrome&logoColor=white" />
+</a>
+<a href="https://www.linkedin.com/in/sitrakiniaina-raharilovatiana-780052418/">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+<a href="mailto:sitraka11raharilovatiana@gmail.com">
+  <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
 
 </div>
 
 ---
 
-## À propos
+## 👨‍💻 Profile
 
-Développeur backend spécialisé en **Java et Spring Boot**, avec près de **3 ans d’expérience en entreprise**. Je conçois des API REST et des applications web, et j’ai contribué à des projets impliquant des architectures microservices et des solutions de paiement en ligne.
+```ts
+const sitraka = {
+  pseudo: "SitrakaNiaina",
+  role: "Développeur Backend - Orientation Mobile",
+  pays: "Madagascar 🇲🇬",
+  stackPrincipale: ["Spring Boot/Java", "ASP .NET/C#", "Node.js/JS"],
+  enCoursDapprentissage: ["Python avancé", "Développement Android/IOS"],
+  objectif: "Construire des applications web et mobiles propres, utiles et performantes",
+  disponiblePour: ["Stage", "Freelance", "Projets open source"],
+};
+```
 
-J’aime construire des solutions utiles, maintenables et performantes, tout en continuant à développer mes compétences côté mobile.
+- ⚡ Fun fact : Développeur Java / Spring Boot avec près de 3 ans d’expérience en entreprise : API REST, architecture micorservices, paiement en 
+ligne et applications web.
 
-- **Spécialité :** développement backend
-- **Technologies principales :** Java / Spring Boot, C# / ASP.NET et JavaScript / Node.js
-- **En apprentissage :** Python avancé et développement Android / iOS
-- **Intéressé par :** stages, missions freelance et projets open source
+---
 
-## Compétences techniques
+## 🛠️ Stack technique
 
-**Frontend**  
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=222222)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
-![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
+**Frontend**
 
-**Backend**  
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=csharp&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,angular,bootstrap&theme=dark" />
 
-**Bases de données, outils et mobile**  
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+**Backend**
 
-## Projets
+<img src="https://skillicons.dev/icons?i=spring,java,asp.net,c#,nodejs,express,mongodb,mysql,postgres&theme=dark" />
 
-| Projet | Description | Technologies |
-| --- | --- | --- |
-| [Gestion de Produit](https://github.com/SitrakaNiaina/VueJS-Spring-MongoDB) | Application de gestion de produits avec une interface Vue.js et une API Spring. | Vue.js · Spring Boot · MongoDB |
-| [Projet MEAN](https://github.com/SitrakaNiaina/m1p13mean-1092-1122) | Projet web réalisé avec la stack MEAN. | MongoDB · Express · Angular · Node.js |
+**Mobile, outils & DevOps**
 
-## Me contacter
+<img src="https://skillicons.dev/icons?i=kolin,git,github,docker,postman,vscode&theme=dark" />
 
-Je suis ouvert aux échanges professionnels, aux opportunités de stage et aux collaborations sur des projets.
+---
 
-- [LinkedIn](https://www.linkedin.com/in/sitrakiniaina-raharilovatiana-780052418/)
-- [GitHub](https://github.com/SitrakaNiaina)
-- [Email](mailto:sitraka11raharilovatiana@gmail.com)
+## 📌 Projets mis en avant
+
+| Projet | Description | Stack |
+|--------|-------------|-------|
+| [**Gestion de Produit**](https://github.com/SitrakaNiaina/VueJS-Spring-MongoDB) | Application full-stack avec front Vue et API Spring | ![Vue](https://img.shields.io/badge/-Vue-42b883?logo=vuedotjs&logoColor=white) ![Spring](https://img.shields.io/badge/-Spring-6DB33F?logo=spring&logoColor=white) ![MongoDB](https://img.shields.io/badge/-MongoDB-47A248?logo=mongodb&logoColor=white) |
+| [**MEAN**](https://github.com/SitrakaNiaina/m1p13mean-1092-1122) | Projet Description | ![TS](https://img.shields.io/badge/-TypeScript-3178c6?logo=typescript&logoColor=white) ![Angular](https://img.shields.io/badge/-Angular-DD0031?logo=angular&logoColor=white) ![Node](https://img.shields.io/badge/-Node.js-339933?logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/-Express-000000?logo=express&logoColor=white) |
+
+---
+
+## 📊 Statistiques GitHub
 
 <div align="center">
 
-*Code propre, idées claires, apprentissage continu.*
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=SitrakaNiaina&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=42b883&icon_color=3178c6" />
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SitrakaNiaina&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=42b883" />
+
+<img src="https://streak-stats.demolab.com/?user=SitrakaNiaina&theme=github-dark&hide_border=true&background=0d1117&ring=42b883&fire=3178c6&currStreakLabel=42b883" />
+
+</div>
+
+---
+
+## 🐍 Mon activité
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/SitrakaNiaina/SitrakaNiaina/output/github-contribution-grid-snake-dark.svg" alt="snake" />
+</div>
+
+---
+
+## 📫 Me contacter
+
+<div align="center">
+
+<a href="https://github.com/SitrakaNiaina">
+  <img src="https://img.shields.io/badge/Portfolio-0d1117?style=flat-square&logo=googlechrome&logoColor=42b883" />
+</a>
+<a href="https://www.linkedin.com/in/sitrakiniaina-raharilovatiana-780052418/">
+  <img src="https://img.shields.io/badge/LinkedIn-0d1117?style=flat-square&logo=linkedin&logoColor=0A66C2" />
+</a>
+<a href="mailto:sitraka11raharilovatiana@gmail.com">
+  <img src="https://img.shields.io/badge/Gmail-0d1117?style=flat-square&logo=gmail&logoColor=EA4335" />
+</a>
+
+<br/><br/>
+
+*« Code propre, idées claires, apprentissage continu. »*
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:3178c6,50:42b883,100:0d1117&height=100&section=footer" />
 
 </div>
