@@ -1,45 +1,41 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:42b883,100:3178c6&height=200&section=header&text=Sitraka%20Niaina&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20MEAN%20%2B%20Vue%20%2B%20Spring&descAlignY=58&descSize=18" alt="banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:42b883,100:3178c6&height=200&section=header&text=RAHARILOVATIANA%20Sitrakiniaina&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Développeur%20%Backend/Mobile%20%7C%JAVA%20%7C%SPING%20%7C%ANDROID/IOS&descAlignY=58&descSize=18" alt="banner" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=42B883&center=true&vCenter=true&width=650&lines=Bienvenue+sur+mon+profil+%F0%9F%91%8B;D%C3%A9veloppeur+Full-Stack+%40+Madagascar+%F0%9F%87%B2%F0%9F%87%AC;MEAN+Stack+%7C+Vue.js+%7C+Spring+Boot;Toujours+en+train+d'apprendre+et+de+construire+%F0%9F%9A%80" alt="Typing SVG" />
 
 <br/>
 
-<a href="https://portfolio-sitrakaniaina.onrender.com/">
-  <img src="https://img.shields.io/badge/Portfolio-Voir%20mon%20site-42b883?style=for-the-badge&logo=googlechrome&logoColor=white" />
+<a href="https://github.com/SitrakaNiaina">
+  <img src="https://img.shields.io/badge/Portfolio-42b883?style=for-the-badge&logo=googlechrome&logoColor=white" />
 </a>
 <a href="https://www.linkedin.com/in/sitrakiniaina-raharilovatiana-780052418/">
-  <img src="https://img.shields.io/badge/LinkedIn-Me%20contacter-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
 <a href="mailto:sitraka11raharilovatiana@gmail.com">
-  <img src="https://img.shields.io/badge/Email-Écris--moi-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+  <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
-
-<img src="https://komarev.com/ghpvc/?username=SitrakaNiaina&label=Visites&color=3178c6&style=flat-square" />
 
 </div>
 
 ---
 
-## 👨‍💻 À propos de moi
+## 👨‍💻 Profile
 
 ```ts
 const sitraka = {
   pseudo: "SitrakaNiaina",
-  role: "Développeur Full-Stack",
+  role: "Développeur Backend - Orientation Mobile",
   pays: "Madagascar 🇲🇬",
-  stackPrincipale: ["MongoDB", "Express", "Angular", "Node.js", "Vue.js", "Spring Boot"],
-  enCoursDapprentissage: ["TypeScript avancé", "Architecture microservices", "Docker & CI/CD"],
+  stackPrincipale: ["Spring Boot/Java", "ASP .NET/C#", "Node.js/JS"],
+  enCoursDapprentissage: ["Python avancé", "Développement Android/IOS"],
   objectif: "Construire des applications web et mobiles propres, utiles et performantes",
   disponiblePour: ["Stage", "Freelance", "Projets open source"],
 };
 ```
 
-- 🔭 Je travaille actuellement sur des projets **MEAN** et **full-stack**
-- 🌱 Je renforce mes bases en **TypeScript**, **architecture** et **DevOps**
-- 🤝 Ouvert aux collaborations et aux opportunités
-- ⚡ Fun fact : *(ajoute ici une anecdote qui te ressemble)*
+- ⚡ Fun fact : Développeur Java / Spring Boot avec près de 3 ans d’expérience en entreprise : API REST, architecture micorservices, paiement en 
+ligne et applications web.
 
 ---
 
@@ -47,17 +43,15 @@ const sitraka = {
 
 **Frontend**
 
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,angular,vue,tailwind,bootstrap&theme=dark" />
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,angular,bootstrap&theme=dark" />
 
 **Backend**
 
-<img src="https://skillicons.dev/icons?i=nodejs,express,java,spring,mongodb,mysql,postgres&theme=dark" />
+<img src="https://skillicons.dev/icons?i=spring,java,asp.net,c#,nodejs,express,mongodb,mysql,postgres&theme=dark" />
 
 **Mobile, outils & DevOps**
 
-<img src="https://skillicons.dev/icons?i=flutter,git,github,docker,postman,vscode,linux,figma&theme=dark" />
-
-> Retire les icônes que tu ne maîtrises pas. Un profil honnête vaut mieux qu'un profil surchargé.
+<img src="https://skillicons.dev/icons?i=kolin,git,github,docker,postman,vscode&theme=dark" />
 
 ---
 
@@ -65,10 +59,8 @@ const sitraka = {
 
 | Projet | Description | Stack |
 |--------|-------------|-------|
-| [**VueJS-Spring-MongoDB**](https://github.com/SitrakaNiaina/VueJS-Spring-MongoDB) | Application full-stack avec front Vue et API Spring | ![Vue](https://img.shields.io/badge/-Vue-42b883?logo=vuedotjs&logoColor=white) ![Spring](https://img.shields.io/badge/-Spring-6DB33F?logo=spring&logoColor=white) ![MongoDB](https://img.shields.io/badge/-MongoDB-47A248?logo=mongodb&logoColor=white) |
-| [**m1p13mean-1092-1122**](https://github.com/SitrakaNiaina/m1p13mean-1092-1122) | Projet MEAN de Master 1 *(décris le but du projet)* | ![TS](https://img.shields.io/badge/-TypeScript-3178c6?logo=typescript&logoColor=white) ![Angular](https://img.shields.io/badge/-Angular-DD0031?logo=angular&logoColor=white) |
-| [**Mean-back**](https://github.com/SitrakaNiaina/Mean-back) | Backend REST API Node / Express / MongoDB | ![Node](https://img.shields.io/badge/-Node.js-339933?logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/-Express-000000?logo=express&logoColor=white) |
-| [**Seance-4-TP-mobile**](https://github.com/SitrakaNiaina/Seance-4-TP-mobile) | TP de développement mobile | ![HTML](https://img.shields.io/badge/-HTML5-E34F26?logo=html5&logoColor=white) |
+| [**Gestion de Produit**](https://github.com/SitrakaNiaina/VueJS-Spring-MongoDB) | Application full-stack avec front Vue et API Spring | ![Vue](https://img.shields.io/badge/-Vue-42b883?logo=vuedotjs&logoColor=white) ![Spring](https://img.shields.io/badge/-Spring-6DB33F?logo=spring&logoColor=white) ![MongoDB](https://img.shields.io/badge/-MongoDB-47A248?logo=mongodb&logoColor=white) |
+| [**MEAN**](https://github.com/SitrakaNiaina/m1p13mean-1092-1122) | Projet Description | ![TS](https://img.shields.io/badge/-TypeScript-3178c6?logo=typescript&logoColor=white) ![Angular](https://img.shields.io/badge/-Angular-DD0031?logo=angular&logoColor=white) ![Node](https://img.shields.io/badge/-Node.js-339933?logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/-Express-000000?logo=express&logoColor=white) |
 
 ---
 
@@ -91,17 +83,21 @@ const sitraka = {
   <img src="https://raw.githubusercontent.com/SitrakaNiaina/SitrakaNiaina/output/github-contribution-grid-snake-dark.svg" alt="snake" />
 </div>
 
-> Cette animation s'affiche après avoir ajouté le workflow GitHub Actions décrit dans le guide.
-
 ---
 
 ## 📫 Me contacter
 
 <div align="center">
 
-<a href="https://portfolio-sitrakaniaina.onrender.com/"><img src="https://img.shields.io/badge/Portfolio-0d1117?style=flat-square&logo=googlechrome&logoColor=42b883" /></a>
-<a href="https://www.linkedin.com/in/TON-LIEN-LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0d1117?style=flat-square&logo=linkedin&logoColor=0A66C2" /></a>
-<a href="mailto:TON-EMAIL@exemple.com"><img src="https://img.shields.io/badge/Gmail-0d1117?style=flat-square&logo=gmail&logoColor=EA4335" /></a>
+<a href="https://github.com/SitrakaNiaina">
+  <img src="https://img.shields.io/badge/Portfolio-0d1117?style=flat-square&logo=googlechrome&logoColor=42b883" />
+</a>
+<a href="https://www.linkedin.com/in/sitrakiniaina-raharilovatiana-780052418/">
+  <img src="https://img.shields.io/badge/LinkedIn-0d1117?style=flat-square&logo=linkedin&logoColor=0A66C2" />
+</a>
+<a href="mailto:sitraka11raharilovatiana@gmail.com">
+  <img src="https://img.shields.io/badge/Gmail-0d1117?style=flat-square&logo=gmail&logoColor=EA4335" />
+</a>
 
 <br/><br/>
 
